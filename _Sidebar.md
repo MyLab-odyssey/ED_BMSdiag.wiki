@@ -1,7 +1,7 @@
-[[Home]]
+**[[Home]]**
 
-[[Use ED BMSdiag]]
+**[[Use ED BMSdiag]]**
 
-[[Data Analysis]]
+**[[Data Analysis]]**
 
-[[CAN Bus Basics]]
+**[[CAN Bus Basics]]**
