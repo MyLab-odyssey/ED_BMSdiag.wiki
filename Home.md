@@ -1,7 +1,7 @@
 ### Welcome to the ED_BMSdiag!
 Get your own diagnostic data from your Smart electric drive EV.
 
-* Learn how to [install](Installation.md) the software.
+* Learn how to [install]([[Installation]]) the software.
 * Get started to [use the diagnostics](Use-ED-BMSdiag.md).
 
 <p align="center">
