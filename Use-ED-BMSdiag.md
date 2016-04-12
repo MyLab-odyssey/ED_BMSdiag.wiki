@@ -1,6 +1,6 @@
 How to use the diagnostics tool:
 
-The hardware will communicate via a serial USB connection, so you need a serial terminal or the Arduino-IDE to see the output. The Arduino will transmit the data at 115200 Baud. On OS X you can use CoolTerm - on Windows use e.g. HyperTerminal.
+The hardware will communicate via a serial USB connection, so you need a the Arduino-IDE or a serial terminal to see the output. The Arduino will transmit the data at 115200 Baud. You can use CoolTerm ([Mac](http://freeware.the-meiers.org/CoolTerm_Mac.zip) / [Win](http://freeware.the-meiers.org/CoolTerm_Win.zip)) or a similar terminal.
 
 1. Connect the USB port to your computer.
 2. Open your serial monitor / terminal and watch for this dialog to come up:
