@@ -1,1 +1,14 @@
-How to use the diagnostics tool...
+How to use the diagnostics tool:
+
+The hardware will communicate via a serial USB connection, so you need a serial terminal or the Arduino-IDE to see the output. The Arduino will transmit the data at 115200 Baud. On OS X you can use CoolTerm - on Windows use e.g. HyperTerminal.
+
+1. Connect the USB port to your computer.
+2. Open your serial monitor / terminal and watch for this dialog to come up:
+<p align="left">
+<img  src="https://raw.githubusercontent.com/MyLab-odyssey/ED_BMSdiag/master/pictures/ED_BMSdiag_starting_up.png" /><p/>
+3. Connect the box to the OBD port of the car and activate it. Set key to position I.
+<p align="left">
+<img  src="https://raw.githubusercontent.com/MyLab-odyssey/ED_BMSdiag/master/pictures/ED%20BMSdiag_label.jpg" /><p/>
+
+4. The Smart will indicate an active CAN-Bus with a lit 'P'. This can also be achieved by unlocking the car with the remote-key.
+5. When you get a "CONNECTED" message you can initiate the battery scan with key-press...
