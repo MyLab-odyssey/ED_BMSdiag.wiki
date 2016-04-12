@@ -1,6 +1,6 @@
 How to use the diagnostics tool:
 
-The hardware will communicate via a serial USB connection, so you need a the Arduino-IDE or a serial terminal to see the output. The Arduino will transmit the data at 115200 Baud. You can use CoolTerm ([Mac](http://freeware.the-meiers.org/CoolTerm_Mac.zip) / [Win](http://freeware.the-meiers.org/CoolTerm_Win.zip)) or a similar terminal.
+The hardware will communicate via a serial USB connection, so you need the Arduino-IDE or a serial terminal to see the output. The Arduino will transmit the data at 115200 Baud. You can use CoolTerm ([Mac](http://freeware.the-meiers.org/CoolTerm_Mac.zip) / [Win](http://freeware.the-meiers.org/CoolTerm_Win.zip)) or a similar terminal.
 
 1. Connect the USB port to your computer.
 2. Open your serial monitor / terminal and watch for this dialog to come up:
@@ -10,5 +10,5 @@ The hardware will communicate via a serial USB connection, so you need a the Ard
 <p align="left">
 <img  src="https://raw.githubusercontent.com/MyLab-odyssey/ED_BMSdiag/master/pictures/ED%20BMSdiag_label.jpg" /><p/>
 
-4. The Smart will indicate an active CAN-Bus with a lit 'P'. This can also be achieved by unlocking the car with the remote-key.
+4. The Smart will indicate an active CAN-Bus with a lit 'P'. This can also be achieved by unlocking the car with the remote-key. In this case the high voltage contactors are not initiated. Recent capacity measurements are only updated with the car active (contactors closed).
 5. When you get a "CONNECTED" message you can initiate the battery scan with key-press...
