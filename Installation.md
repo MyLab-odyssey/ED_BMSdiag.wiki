@@ -1,5 +1,4 @@
-## Installation
-Tutorial on how to set up the Arduino-IDE, install the project files and program the Arduino.
+Hints how to set up the Arduino-IDE, install the project files and program the Arduino.
 
 1. Download the Arduino-IDE for your operating system from [arduino.cc](https://www.arduino.cc) or [arduino.org](http://www.arduino.org). Follow the instructions and [get started](https://www.arduino.cc/en/Guide/HomePage).
 2. Launch the Arduino-IDE and get used to it. Load an example (like blink sketch), connect the controller board and upload the program.
