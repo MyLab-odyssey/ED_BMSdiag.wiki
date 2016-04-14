@@ -1,14 +1,16 @@
 How to use the diagnostics tool:
 
-The hardware will communicate via a serial USB connection, so you need the Arduino-IDE or a serial terminal to see the output. The Arduino will transmit the data at 115200 Baud. You can use CoolTerm ([Mac](http://freeware.the-meiers.org/CoolTerm_Mac.zip) / [Win](http://freeware.the-meiers.org/CoolTerm_Win.zip)) or a similar terminal.
+The hardware will communicate via a serial USB connection, so you need the Arduino-IDE or a serial terminal to see the output. The Arduino will transmit the data at 115200 Baud. You can use CoolTerm ([Mac](http://freeware.the-meiers.org/CoolTerm_Mac.zip) / [Win](http://freeware.the-meiers.org/CoolTerm_Win.zip)) or a similar terminal. If you have not installed the Arduino-IDE and the serial port will not show up, please install the Arduino USB drivers (this is most likely on Windows).
 
 1. Connect the USB port to your computer.
 2. Open your serial monitor / terminal and watch for this dialog to come up:
-<p align="left">
+<p align="center">
 <img  src="pictures/ED_BMSdiag_starting_up.png" width="480"/><p/>
-3. Connect the box to the OBD port of the car and activate it. Set key to position I.
-<p align="left">
+3. Connect the box to the OBD port of the car and activate it by setting the key to position I. :
+<p align="center">
 <img  src="pictures/ED%20BMSdiag_label.jpg" width="480"/><p/>
 
-4. The Smart will indicate an active CAN-Bus with a lit 'P'. This can also be achieved by unlocking the car with the remote-key. In this case the high voltage contactors are not initiated. Recent capacity measurements are only updated with the car active (contactors closed).
-5. When you get a "CONNECTED" message you can initiate the battery scan with key-press...
+4. The Smart will indicate an active CAN-Bus with a lit 'P':
+<p align="center">
+<img  src="pictures/LEDparking.jpg" width="240"/><p/>This can also be achieved by unlocking the car with the remote-key. In this case the high voltage contactors are not initiated. Recent capacity measurements are only updated with the car active (contactors closed).
+5. When you get a **CONNECTED** message, you can initiate the battery scan with key-press...
