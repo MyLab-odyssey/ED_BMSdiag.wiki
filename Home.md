@@ -5,5 +5,5 @@ Get your own diagnostic data from your Smart electric drive EV.
 * Get started to [[use the diagnostics|Use-ED-BMSdiag]].
 
 <p align="center">
-<img  src="pictures/ED_BMSdiag_case.JPG" width="640"/>
+<img  src="pictures/ED_BMSdiag_case.jpg" width="640"/>
 <p/>
