@@ -5,5 +5,5 @@ Hints how to set up the Arduino-IDE, install the project files and program the A
 3. When familiar with your tools, download the [ED_BMDdiag-Repo](https://github.com/MyLab-odyssey/ED_BMSdiag/archive/master.zip) and unzip it. Copy the content - the file structure within the arduino folder should look like this:
 <p align="left">
 <img  src="pictures/Arduino_folder_structure.png" /><p/>
-4. If the Arduino-IDE was running close and reopen it. Load the ED_BMSdiag.ino sketch, compile and flash it.
-5. Analyze your battery...
+4. If the Arduino-IDE was running close and reopen it. Load the *ED_BMSdiag.ino* sketch, compile and flash it.
+5. [[Analyze your battery|Use-ED-BMSdiag]]...

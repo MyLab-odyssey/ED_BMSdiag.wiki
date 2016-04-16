@@ -1,6 +1,6 @@
 How to use the diagnostics tool:
 
-The hardware will communicate via a serial USB connection, so you need the Arduino-IDE or a serial terminal to see the output. The Arduino will transmit the data at 115200 Baud. You can use CoolTerm ([Mac](http://freeware.the-meiers.org/CoolTerm_Mac.zip) / [Win](http://freeware.the-meiers.org/CoolTerm_Win.zip)) or a similar terminal. If you have not installed the Arduino-IDE and the serial port will not show up, please install the Arduino USB drivers (this is most likely on Windows).
+The hardware will communicate via a serial USB connection, so you need the Arduino-IDE or a serial terminal to see the output. The Arduino will transmit the data at 115200/8-N-1 Baud. You can use CoolTerm ([Mac](http://freeware.the-meiers.org/CoolTerm_Mac.zip) / [Win](http://freeware.the-meiers.org/CoolTerm_Win.zip)) or a similar terminal. If you have not installed the Arduino-IDE and the serial port will not show up, please install the Arduino USB drivers (this is most likely on Windows).
 
 1. Connect the USB port to your computer.
 2. Open your serial monitor / terminal and watch for this dialog to come up:
