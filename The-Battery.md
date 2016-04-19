@@ -2,6 +2,7 @@ The Smart electric drive has a liquid cooled traction battery pack.
 It consists of 93 li-ion cells and has a maximum voltage of 390V.
 Within the battery pack are three modules with 31 stacked cells.
 The cells are kept in a lightweight aluminum frame for stacking.
+
 On top of the module are two cooling plates for heat dissipation by the coolant.
 Each module has it's own supervisory electronics for voltage measurement and balancing control of the cells.
 
@@ -12,7 +13,7 @@ Here you find an overview of the battery system an the technical data:
 <p/>
 
 manufacturer                | Deutsche ACCUmotive GmbH & Co. KG
-:----------------------------|:----------------------------------
+:---------------------------|:----------------------------------
 type                        | E18-1 EV Batterie
 number of cells             | 93
 manufacturer of cells       | LiTec Battery GmbH
@@ -25,7 +26,7 @@ nominal power               | 70/110 kW
 mass                        | 179 kg
 size                        | (1105 x 587 x 195) mm
 
-[**source**: BAM Federal Institute for Materials Research and Testing, page 4
+[**source:** BAM Federal Institute for Materials Research and Testing, page 4.
 ](https://www.unece.org/fileadmin/DAM/trans/danger/publi/adr/Other_notif/13-0052rev2-KeTec_F.pdf)
 
 **additional pictures** @media.daimler.com:
