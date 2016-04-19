@@ -8,4 +8,6 @@
 
 **[[The Battery]]**
 
+**[[Battery Management System]]**
+
 **[[CAN Bus Basics]]**
