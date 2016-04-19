@@ -12,7 +12,7 @@ Here you find an overview of the battery system an the technical data:
 <p/>
 
 manufacturer                | Deutsche ACCUmotive GmbH & Co. KG
-----------------------------|----------------------------------
+:----------------------------|:----------------------------------
 type                        | E18-1 EV Batterie
 number of cells             | 93
 manufacturer of cells       | LiTec Battery GmbH
