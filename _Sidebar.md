@@ -6,6 +6,4 @@
 
 **[[Data Analysis]]**
 
-**[[The Battery]]**
-
 **[[CAN Bus Basics]]**
