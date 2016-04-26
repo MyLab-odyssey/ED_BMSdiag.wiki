@@ -5,8 +5,9 @@ The cells are kept in a lightweight aluminum frame for stacking.
 
 On top of the module are two cooling plates for heat dissipation by the coolant.
 Each module has it's own supervisory electronics for voltage measurement and balancing control of the cells.
+It will also monitor the temperature with three sensors (Theta 1..3)
 
-Here you find an overview of the battery system an the technical data:
+Here you find an overview of the battery system and the technical data:
 
 <p align="left">
 <img  src="pictures/E_18_ACCUmotive.jpg" width="640"/>
