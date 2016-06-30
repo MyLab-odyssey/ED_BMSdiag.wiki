@@ -2,7 +2,7 @@
 Get your own diagnostic data from your Smart electric drive EV.
 
 * Learn how to [[install|Installation]] the software.
-  ([[deutsche Version|Installation_DE]])
+  ([[deutsche Anleitung|Installation_DE]])
 * Get started to [[use the diagnostics|Use-ED-BMSdiag]].
 
 <p align="center">
