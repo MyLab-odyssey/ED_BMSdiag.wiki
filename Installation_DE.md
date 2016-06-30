@@ -1,4 +1,4 @@
-Kurzanleitung Installation ED_BMSdiag
+Kurzanleitung ED_BMSdiag-Installation
 
 Arduino IDE herunterladen und installieren
 	<https://www.arduino.cc/en/Main/Software>
