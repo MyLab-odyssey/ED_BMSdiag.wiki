@@ -1,11 +1,11 @@
-Kurzanleitung ED_BMSdiag-Installation
+**Kurzanleitung ED_BMSdiag-Installation**
 
 1. [Arduino IDE herunterladen](https://www.arduino.cc/en/Main/Software) und installieren
 
-2. Den [ED_BMSdiag-Code von Github herunterladen](https://github.com/MyLab-odyssey/ED_BMSdiag) und in entsprechende Verzeichnisse bewegen:<p align="left">
-<img  src="pictures/Arduino_folder_structure.png" /><p/>
+2. Den [ED_BMSdiag-Code von Github herunterladen](https://github.com/MyLab-odyssey/ED_BMSdiag) und in entsprechende Verzeichnisse bewegen:
 
-	Bei Windows und OS X erstellt die Arduino-Software nach der Installation ein „Arduino“-Verzeichnis im „Dokumente“-Ordner des jeweiligen Nutzers. Darin bitte die Daten von Github so ablegen:
+	Bei Windows und OS X erstellt die Arduino-Software nach der Installation ein „Arduino“-Verzeichnis im „Dokumente“-Ordner des jeweiligen Nutzers. Darin bitte die Daten von Github so ablegen:<p align="left">
+	<img  src="pictures/Arduino_folder_structure.png" /><p/>
 3. Die Arduino-Entwicklungsumgebung (IDE) starten **und sich damit vertraut machen!**
 
   Zum Beispiel für einen ersten Test den „Blink“-Sketch (Sketch = kleines Testprogramm) laden:
