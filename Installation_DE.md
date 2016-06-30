@@ -18,8 +18,7 @@
 
   Den Sketch ("Blink") kompilieren und hochladen (1). Blinkt die LED am Board? Wurden Fehler gemeldet?
 
-4. EB_BMSdiag.ino öffnen und auf den Arduino hochladen.
-über: Datei > Sketchbook > sketches > ED_BMSdiag > ED_BMSdiag
+4. EB_BMSdiag.ino öffnen (Datei > Sketchbook > sketches > ED_BMSdiag > ED_BMSdiag) und auf den Arduino hochladen. 
 
 5. Als ersten Test den seriellen Monitor (2) starten. **(Zeilenumbruch (CR) und Baudrate 115200 überprüfen / einstellen).**
 
