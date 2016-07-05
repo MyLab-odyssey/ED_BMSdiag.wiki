@@ -31,6 +31,6 @@ size                        | (1105 x 587 x 195) mm
 ](https://www.unece.org/fileadmin/DAM/trans/danger/publi/adr/Other_notif/13-0052rev2-KeTec_F.pdf)
 
 **additional pictures** @media.daimler.com:
-[#1](http://media.daimler.com/Projects/c2c/channel/images/1143814_2344689_1024_683_15C589_01.jpg)
-[#2](http://media.daimler.com/Projects/c2c/channel/images/1190480_2484596_1024_683_16A51.jpg)
-[#3](http://media.daimler.com/Projects/c2c/channel/images/1143816_2344695_682_1023_15C589_03.jpg)
+[#1](http://media.daimler.com/marsMediaSite/de/instance/picture.xhtml?oid=7553929)
+[#2](http://media.daimler.com/marsMediaSite/de/instance/picture.xhtml?oid=7566506)
+[#3](http://media.daimler.com/marsMediaSite/de/instance/picture.xhtml?oid=7553949)
