@@ -21,10 +21,9 @@ When data is collected normally you get a status message like this "Reading data
 
 3. **Cellvoltages from the BMS**
 
-  <pre><code>
-  CV mean : 4144 mV, dV = 53 mV
-  CV min  : 4113 mV
-  CV max  : 4166 mV<code><pre>  
+  `CV mean : 4144 mV, dV = 53 mV`  
+  `CV min  : 4113 mV`  
+  `CV max  : 4166 mV`
 
   Cell voltages as mean, minimum and maximum value. `dV` is the delta between min and max.
 
@@ -33,24 +32,24 @@ When data is collected normally you get a status message like this "Reading data
 
 4. **Capacity Measurement of the BMS**
 
-  <pre><code>Last measurement      : 0 day(s)
-Measurement estimation: 0.818
-Actual estimation     : 0.810<code><pre>
+  `Last measurement      : 0 day(s)`  
+`Measurement estimation: 0.818`  
+`Actual estimation     : 0.810`
 
   The BMS does monitor the capacity of all individual cells during charge. It will show the number of days since the last successful measurement.  
   `0 day(s)` indicate a refreshed values. The quality of the measurement will be estimated. Values >0.8 indicate a reliable result. The quality will be improved by a large ∆SOC - so beginning a charge from 20% to a full 100% will get an estimate of about 0.85 .
 
-  <pre><code>CAP mean: 18472 As/10, 51.3 Ah
-CAP min : 17881 As/10, 49.7 Ah
-CAP max : 18958 As/10, 52.7 Ah<code><pre>
+  `CAP mean: 18472 As/10, 51.3 Ah`  
+  `CAP min : 17881 As/10, 49.7 Ah`  
+  `CAP max : 18958 As/10, 52.7 Ah`
 
   Beside the individual data the BMS will calculate a capacity estimate for a reference temperature of about 25°C. These values do not indicate the real charge!
 
 5. **High Voltage Contactor**
 
-  <pre><code>HV contactor state ON, low current: 12 s
-cycles left   : 295902
-of max. cycles: 300000<code><pre>
+  `HV contactor state ON, low current: 12 s`  
+  `cycles left   : 295902`  
+  `of max. cycles: 300000`
 
   The car has a special high voltage, high current contactor to disconnect from the battery system when it is inactive. Here you get the cycles of the contactor left (and the possible count - by design). The ON / OFF / Low Current state is monitored and indicated by a counter in seconds.
 
@@ -59,11 +58,11 @@ of max. cycles: 300000<code><pre>
 
 6. Battery Temperatures
 
-  <pre><code>Temperatures Battery-Unit /degC:
-module 1: 29.8, 36.5, 31.3
-module 2: 30.8, 37.8, 31.6
-module 3: 30.2, 35.7, 30.3
-  mean : 32.7, min : 29.8, max : 37.9
-coolant : 27.7<code><pre>
+  `Temperatures Battery-Unit /degC:`  
+  `module 1: 29.8, 36.5, 31.3`  
+  `module 2: 30.8, 37.8, 31.6`  
+  `module 3: 30.2, 35.7, 30.3`  
+  `mean : 32.7, min : 29.8, max : 37.9`  
+  `coolant : 27.7`
 
   Monitor the temperature of the battery system. Each Module has three thermal sensors. When the middle sensor is about 8 to 10 °C higher as the two on the edge, the module is probably balancing the cells.
