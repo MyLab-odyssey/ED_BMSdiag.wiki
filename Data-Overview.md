@@ -44,7 +44,7 @@ Actual estimation     : 0.810<code><pre>
 CAP min : 17881 As/10, 49.7 Ah
 CAP max : 18958 As/10, 52.7 Ah<code><pre>
 
-Beside the individual data the BMS will calculate a capacity estimate for a reference temperature of about 25°C. These values do not indicate the real charge!
+  Beside the individual data the BMS will calculate a capacity estimate for a reference temperature of about 25°C. These values do not indicate the real charge!
 
 5. **High Voltage Contactor**
 
