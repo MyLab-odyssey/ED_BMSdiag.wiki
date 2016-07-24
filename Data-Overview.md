@@ -41,7 +41,7 @@ When data is collected normally you get a status message like this "Reading data
   `CAP min : 17881 As/10, 49.7 Ah`  
   `CAP max : 18958 As/10, 52.7 Ah`
 
-  Beside the individual data the BMS will calculate a capacity estimate for a reference temperature of about 25°C. These values do not indicate the real charge!
+  Beside the individual data the BMS will calculate a capacity estimate for a reference temperature of about 25 *°C*. These values do not indicate the real charge!
 
 5. **High Voltage Contactor**
 
@@ -52,7 +52,7 @@ When data is collected normally you get a status message like this "Reading data
   The car has a special high voltage, high current contactor to disconnect from the battery system when it is inactive. Here you get the cycles of the contactor left (and the possible count - by design). The ON / OFF / Low Current state is monitored and indicated by a counter in seconds.
 
   In addition the isolation on the DC circuit will be measured:  
-  `DC isolation  : 5730 kOhm, NO FAULT`. A fault will be reported by valued under 1000 kOhm.
+  `DC isolation  : 5730 kOhm, NO FAULT`. A fault will be reported by valued under 1000 *kOhm*.
 
 6. **Battery Temperatures**
 
@@ -63,4 +63,22 @@ When data is collected normally you get a status message like this "Reading data
   `mean : 32.7, min : 29.8, max : 37.9`  
   `coolant : 27.7`
 
-  Monitor the temperature of the battery system. Each Module has three thermal sensors. When the middle sensor is about 8 to 10 °C higher as the two on the edge, the module is probably balancing the cells.
+  Monitor the temperature of the battery system. Each Module has three thermal sensors. When the middle sensor is about 8 to 10 *°C* higher as the two on the edge, the module is probably balancing the cells. By design the active cooling system will keep the temperature below 45 *°C*.
+
+7. **Individual Cell Statistics**
+
+  Here you will find the real measurements of the BMS (done during a charge). A good battery will have only one cell with a slightly lower voltage than the maximum value (about `dV = 25 mV` ). Please also monitor the standard deviation `s`. It will give you an idea about the scattering of the voltages around the mean value. Standard devaitions of `s < 5 mV` are good.
+
+  `CV mean : 3763 mV, dV = 28 mV, s = 4.09 mV`  
+  `CV min  : 3748 mV, # 91`  
+  `CV max  : 3776 mV, # 66`
+
+  Those statistics will also be calculated for the cell capacities:
+
+  `CAP mean: 19292 As/10, 53.6 Ah`  
+  `CAP min : 18584 As/10, 51.6 Ah, # 62`  
+  `CAP max : 19801 As/10, 55.0 Ah, # 91`
+
+  **The minimal value of the capacity will limit the usable energy of the complete battery. The cells are connected in series and the weakest cell will run down first.**
+
+  So **51.6 Ah, # 62** is the minimal capacity of the pack , measured on cell #62.
