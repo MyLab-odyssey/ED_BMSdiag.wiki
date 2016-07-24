@@ -1,5 +1,3 @@
-## Get an Overview of the Collected Data.
-
 The collected data will presented in section for better readability.
 
 When data is collected normally you get a status message like this "Reading data........". Each dot stands for a successful measurement.
@@ -56,7 +54,7 @@ When data is collected normally you get a status message like this "Reading data
   In addition the isolation on the DC circuit will be measured:  
   `DC isolation  : 5730 kOhm, NO FAULT`. A fault will be reported by valued under 1000 kOhm.
 
-6. Battery Temperatures
+6. **Battery Temperatures**
 
   `Temperatures Battery-Unit /degC:`  
   `module 1: 29.8, 36.5, 31.3`  
