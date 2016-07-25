@@ -4,12 +4,13 @@
 
 **[[Use ED BMSdiag]]**
 
-**[[Data Overview]]**
+**[The Collected Data](Data Overview)**
+- **[Overview](Data Overview)**
 
-**[[Data Analysis]]**
+- **[Analysis](Data Analysis)**
 
 **[[The Battery]]**
 
-**[[Battery Management System]]**
+- **[[Battery Management System]]**
 
 **[[CAN Bus Basics]]**
