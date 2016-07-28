@@ -3,6 +3,7 @@
 **[[Installation]]**
 
 **[[Use ED BMSdiag]]**
+- **[[Command Line Interface]]**
 
 **[The Collected Data](Data Overview)**
 - **[Overview](Data Overview)**
