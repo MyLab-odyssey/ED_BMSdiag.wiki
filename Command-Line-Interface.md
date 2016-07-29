@@ -1,1 +1,58 @@
-ToDo CLI commands...
+Starting with version **v0.5.0** ED BMSdiag will feature a Command Line Interface (CLI) to navigate through different diagnostic readouts. You can now get data about the fast charger (NLG6) or the cooling system beside the BMS data.
+See a complete description on the parameters [here](Data Overview).
+
+When the CAN-Bus is connected the system will start a standard query and will show them on a welcome splash screen.
+When the command prompt is displayed `CMD >>`, use the terminal (IDE serial monitor) to enter commands for further readouts.
+
+>**Please set the terminal to CR (carriage return) for a new line. Otherwise the Command will be ignored!**
+
+It is also possible to enter a complete command including additional parameters, e.g. : `log on 10` to activate logging, with an interval of 10 seconds.  
+In every submenu you can enter a complete command like:
+`bms t` to switch to the other submenu and get the requested readout.
+
+1\. **Commands**
+
+|Command | Description
+|--------|------------
+|help, ? | get a list of the available commands.  
+|        |**If you are tight on memory, set the HELP constant to zero (in ED_BMSdiag.h),**
+|bms     | enter the bms submenu
+|nlg6    | enter the fast charger (NLG6) submenu
+|cs      | enter the submenu for cooling and subsystems
+|log     | start / stop logging of data
+|info    | show available memory and status of data logging
+|#       | show real time data (like splash screen)
+|..      | goto main menu
+
+2\. **BMS submenu** (Prompt `BMS >>` )
+
+|Command | Description
+|--------|------------
+|all     | get all available datasets
+|v       | get voltage values
+|t       | get temperatures
+
+3\.  **NLG6 submenu** (Prompt `NLG6 >>` )
+
+> **The menu is only activated, when the NLG6 charger is installed in the car!**
+
+|Command | Description
+|--------|------------
+|all     | get all available datasets
+|t       | get temperatures
+
+4\. **CS submenu** (Prompt `CS >>` )
+
+|Command | Description
+|--------|------------
+|all     | get all available datasets
+
+5\. **Logging data**
+
+|Command | Description
+|--------|------------
+|on      | start logging
+|on [t]  | set logging interval in seconds and start
+|off     | stop logging
+|off [t] | set logging interval in seconds without starting
+|log     | show info of log status
