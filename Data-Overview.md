@@ -115,7 +115,7 @@ ED BMSdiag will present the collected data in sections for better readability. H
 
 ### **Cooling- and Subsystems**
 
-  * ** Main Cooling Loop**
+  * **Main Cooling Loop**
 
     `Temperature   : 30.7 degC`
 
