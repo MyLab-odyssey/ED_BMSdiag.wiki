@@ -1,7 +1,7 @@
 The Smart electric drive has a liquid cooled traction battery pack.
 It consists of 93 li-ion cells and has a maximum voltage of 390V.
-Within the battery pack are three modules with 31 stacked cells.
-The cells are kept in a lightweight aluminum frame for stacking.
+Within the battery pack are three modules with 31 cells.
+Each cell is kept in a lightweight aluminum frame for stacking.
 
 On top of the module are two cooling plates for heat dissipation by the coolant.
 Each module has it's own supervisory electronics for voltage measurement and balancing control of the cells.

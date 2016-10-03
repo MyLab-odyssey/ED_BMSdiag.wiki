@@ -7,8 +7,8 @@ When the command prompt is displayed `CMD >>`, use the terminal (IDE serial moni
 >**Please set the terminal to CR (carriage return) for a new line. Otherwise the Command will be ignored!**
 
 It is also possible to enter a complete command including additional parameters, e.g. : `log on 10` to activate logging, with an interval of 10 seconds.  
-In every submenu you can enter a complete command like:
-`bms t` to switch to the other submenu and get the requested readout.
+>**In every submenu you can enter a complete command like:
+`bms t` to switch to the other submenu and get the requested readout.**
 
 1\. **Commands**
 
@@ -34,7 +34,8 @@ In every submenu you can enter a complete command like:
 
 3\.  **NLG6 submenu** (Prompt `NLG6 >>` )
 
-> **The menu is only activated, when the NLG6 charger is installed in the car!**
+> **The menu is only activated, when the NLG6 charger is installed in the car!
+On startup the system will show `NLG6 detected` if the fast charger is present.**
 
 |Command | Description
 |--------|------------

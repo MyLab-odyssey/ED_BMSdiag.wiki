@@ -15,7 +15,8 @@ ED BMSdiag will present the collected data in sections for better readability. H
     Battery State of Charge. *SOC* will display the value of the dashboard gauge. *realSOC* is the internal value of the BMS
 
     `HV  : 385.8 V, -1.25 A, -0.48 kW`  
-    High Voltage readings of the battery. Total voltage, the current and the power.
+    High Voltage readings of the battery. Total voltage, the current and the calculated power.
+    > ** The amps readout is more precise in the bms submenu, when the data from the BMS is used.**
 
     `LV  : 13.0 V`  On-board voltage of the 12V-battery and the DC/DC (while car is activated).
 
