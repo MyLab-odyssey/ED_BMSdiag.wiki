@@ -20,7 +20,7 @@ The MCP2515 CAN-Controller uses a SPI-Bus for communication with the microcontro
 Find addidtional information about the [SPI-Bus @Wikipedia](https://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus).
 
 3\. **Chip Select (CS)**  
-The ED BMSdiag software will use a CS signal on the Arduino UNO on pin 10 as default. **If you use a CAN-Shield with another CS pin for the MCP2515 please change the default definition in the `ED_BMSdiag.h` file to the correct CS pin:**  
+The ED BMSdiag software will use a CS signal on the Arduino UNO on pin 10 as default. **If you use a CAN-Shield with another CS pin for the MCP2515, please change the default definition in the `ED_BMSdiag.h` file to the correct CS pin:**  
 ```
 #define CS     10  //!< chip select pin of MCP2515 CAN-Controller
 ```
