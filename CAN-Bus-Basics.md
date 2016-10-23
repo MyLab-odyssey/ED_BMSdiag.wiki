@@ -1,12 +1,12 @@
 Find useful information about the CAN bus and tools
 
-1\. **The CAN-Shield**  
+### **The CAN-Shield**  
 Most microcontrollers needs a special CAN controller and CAN transceiver for CAN bus communication. When you use an Arduino UNO you need a CAN bus shield for this purpose.
 Other microcontrollers like Teensy or Particle Photon include the CAN controller. Then you will only need a additional CAN transceiver for the bus connection.
 
 A very common CAN controller is the **MicroChip MCP2515. This one is used in the ED BMSdiag project.** On some CAN shields the MCP2551 transceiver is used. Modern designs will use a ESD hardened type: MCP2561 or MCP2562.
 
-2\. **Using the CAN-Controller**  
+### **Using the CAN-Controller**  
 The MCP2515 CAN controller uses a SPI bus for communication with the microcontroller (MCU). Four signal lines are used as follows:
 
 |Signal|Purpose|
@@ -19,13 +19,13 @@ The MCP2515 CAN controller uses a SPI bus for communication with the microcontro
 >Sometimes CS is called Slave Select (SS).
 Find addidtional information about the [SPI bus @Wikipedia](https://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus).
 
-3\. **Chip Select (CS)**  
+### **Chip Select (CS)**  
 The ED BMSdiag software will use a CS signal on the Arduino UNO on pin 10 as default. **If you use a CAN-Shield with another CS pin for the MCP2515, please change the default definition in the `ED_BMSdiag.h` file to the correct CS pin:**  
 ```
 #define CS     10  //!< chip select pin of MCP2515 CAN-Controller
 ```
 
-4\. **What CAN-Shield should I buy?**
+### **What CAN-Shield should I buy?**
 
 |Shield / Vendor|GPIO voltage| CS Pin |ESD protection|Termination|Remark|
 |---------------|:--------:|:------:|:------------:|:---------:|------|
@@ -37,7 +37,7 @@ The ED BMSdiag software will use a CS signal on the Arduino UNO on pin 10 as def
 
  >Newer microcontroller boards often have 3.3V GPIO voltage. Please then use the CANdiy shield and confiure it to 3.3V (cut a bridge and solder a jumper).
 
- 5\. **The CAN bus itself**
+### **The CAN bus itself**
 
 The CAN bus is a realtime bus system which enables multiple network nodes to communicate over a parallel bus without a host controller. It is used mainly as a vehicle bus. Because of the robustness modified versions are also common in aerospace industries and manufacturing installations.
 

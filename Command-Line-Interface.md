@@ -10,7 +10,7 @@ It is also possible to enter a complete command including additional parameters,
 >**In every submenu you can enter a complete command like:
 `bms t` to switch to the other submenu and get the requested readout.**
 
-1\. **Commands**
+### **Commands**
 
 |Command | Description
 |--------|------------
@@ -24,7 +24,7 @@ It is also possible to enter a complete command including additional parameters,
 |#       | show real time data (like splash screen)
 |..      | goto main menu
 
-2\. **BMS submenu** (Prompt `BMS >>` )
+### **BMS submenu** (Prompt `BMS >>` )
 
 |Command | Description
 |--------|------------
@@ -32,7 +32,7 @@ It is also possible to enter a complete command including additional parameters,
 |v       | get voltage values
 |t       | get temperatures
 
-3\.  **NLG6 submenu** (Prompt `NLG6 >>` )
+###  **NLG6 submenu** (Prompt `NLG6 >>` )
 
 > **The menu is only activated, when the NLG6 charger is installed in the car!
 On startup the system will show `NLG6 detected` if the fast charger is present.**
@@ -42,13 +42,13 @@ On startup the system will show `NLG6 detected` if the fast charger is present.*
 |all     | get all available datasets
 |t       | get temperatures
 
-4\. **CS submenu** (Prompt `CS >>` )
+### **CS submenu** (Prompt `CS >>` )
 
 |Command | Description
 |--------|------------
 |all     | get all available datasets
 
-5\. **Logging data**
+### **Logging data**
 
 |Command | Description
 |--------|------------
