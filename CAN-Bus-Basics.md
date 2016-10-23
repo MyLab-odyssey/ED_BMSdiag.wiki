@@ -46,10 +46,13 @@ Often the bus needs an additional ground reference for the transceivers to work.
 
 When connecting to the OBD port of the car both ground signals are tight together in the diagnostics gateway (the OBD connector is part of). So don´t bother about the correct ground signal ;-)
 
-Overview of the CAN topology and the used components. The bus must be terminated for signal integrity - to avoid signal refections. Commonly <nobr>120 Ohm</nobr> resistors are used at both ends of the bus. **The nodes in between may not use a termination!**
+The bus must be terminated for signal integrity - to avoid signal refections. Commonly <nobr>120 Ohm</nobr> resistors are used at both ends of the bus. **The nodes in between may not use a termination!**
 
+Overview of the CAN topology and the used components:
 <p align="left">
-<img  src="pictures/CAN bus topology.PNG" width="1024"/>
+<img  src="pictures/CAN_bus_topology.png" width="1024"/>
 <p/>
 
 >The diagnostics gateway acts as a bridge between the car bus and the outside world. You can safely enable the termination if you connect the CAN shield (e.g. ECU2) to the diagnostics gateway (e.g. ECU1) as they are the only active nodes in this part of the vehicle.
+
+>Find additional information about the [CAN bus @Wikipedia](https://en.wikipedia.org/wiki/CAN_bus).
