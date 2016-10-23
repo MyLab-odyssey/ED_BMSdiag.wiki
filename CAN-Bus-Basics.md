@@ -30,7 +30,7 @@ The ED BMSdiag software will use a CS signal on the Arduino UNO on pin 10 as def
 |Shield / Vendor|GPIO voltage| CS Pin |ESD protection|Termination|Remark|
 |---------------|:--------:|:------:|:------------:|:---------:|------|
 |[Sparkfun v1.3](https://www.sparkfun.com/products/13262)|5V|10|ESD diode|active|w/o included headers|
-|[CANdiy v2.0](http://www.watterott.com/de/Arduino-CANdiy-Shield)|**5V or 3.3V**|10|in transceiver|jumper|headers to be soldered|
+|[CANdiy v2.0](http://www.watterott.com/de/Arduino-CANdiy-Shield)|**5V or 3.3V**|10|in transceiver|jumper|headers to be soldered, **SPI only on ICSP header**|
 |[Seeedstudio v1.2](http://wiki.seeed.cc/Platform/Arduino/CAN_BUS_Shield/)|5V|**9**|-|switch|headers fitted|
 |[Aptotec v1.2](https://www.amazon.de/gp/product/B00XQ4HGH2)|5V|10?|-|switch|headers fitted|
  >Recommended is a shield with a ESD diode or with a modern transceiver!
@@ -41,7 +41,7 @@ The ED BMSdiag software will use a CS signal on the Arduino UNO on pin 10 as def
 
 The CAN bus is a realtime bus system which enables multiple network nodes to communicate over a parallel bus without a host controller. It is used mainly as a vehicle bus. Because of the robustness modified versions are also common in aerospace industries and manufacturing installations.
 
-On the physical layer the bus uses two wires (CAN-High and CAN-Low) with a differential signal. Base level is 2.5V representing a logical (dominant) low. The high and low signal have 1.5V offset from the base level and signal a logical high as recessive data.  
+On the physical layer the bus uses two wires (CAN-High and CAN-Low) with a differential signal. Base level is 2.5V representing a logical (dominant) low. The high and low signal have 1.0V offset from the base level and signal a logical high as recessive data.  
 Often the bus needs an additional ground reference for the transceivers to work. Long bus systems - like in a car - will separate chassis ground from signal ground for better noise performance. **Keep this in mind if you tab into the active car bus.**
 
 When connecting to the OBD port of the car both ground signals are tight together in the diagnostics gateway (the OBD connector is part of). So don´t bother about the correct ground signal ;-)
