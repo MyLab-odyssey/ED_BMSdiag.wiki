@@ -37,7 +37,7 @@ The ED BMSdiag software will use a CS signal on the Arduino UNO on pin 10 as def
 
  >Newer microcontroller boards often have 3.3V GPIO voltage. Please then use the CANdiy shield and configure it to 3.3V (cut a bridge and solder a jumper).
 
- >For some boards (like CANdiy shield) make shure to fit the ICSP connector for the SPI bus:
+ >For some boards - like CANdiy shield - make sure to fit the ICSP connector for the SPI bus:
  <p align="left">
  <img  src="pictures//ICSP_header.jpg" width="320"/>
  <p/>
