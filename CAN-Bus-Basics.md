@@ -35,7 +35,12 @@ The ED BMSdiag software will use a CS signal on the Arduino UNO on pin 10 as def
 |[Aptotec v1.2](https://www.amazon.de/gp/product/B00XQ4HGH2)|5V|10?|-|switch|headers fitted|
  >Recommended is a shield with a ESD diode or with a modern transceiver!
 
- >Newer microcontroller boards often have 3.3V GPIO voltage. Please then use the CANdiy shield and confiure it to 3.3V (cut a bridge and solder a jumper).
+ >Newer microcontroller boards often have 3.3V GPIO voltage. Please then use the CANdiy shield and configure it to 3.3V (cut a bridge and solder a jumper).
+
+ >For some boards (like CANdiy shield) make shure to fit the ICSP connector for the SPI bus:
+ <p align="left">
+ <img  src="pictures//ICSP_header.jpg" width="320"/>
+ <p/>
 
 ### **The CAN bus itself**
 
