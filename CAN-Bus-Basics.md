@@ -32,7 +32,8 @@ The ED BMSdiag software will use a CS signal on the Arduino UNO on pin 10 as def
 |[Sparkfun v1.3](https://www.sparkfun.com/products/13262)|5V|10|ESD diode|active|w/o included headers|
 |[CANdiy v2.0](http://www.watterott.com/de/Arduino-CANdiy-Shield)|**5V or 3.3V**|10|in transceiver|jumper|headers to be soldered, **SPI only on ICSP header**|
 |[Seeedstudio v1.2](http://wiki.seeed.cc/Platform/Arduino/CAN_BUS_Shield/)|5V|**9**|-|switch|headers fitted|
-|[Aptotec v1.2](https://www.amazon.de/gp/product/B00XQ4HGH2)|5V|10?|-|switch|headers fitted|
+|[Aptotec v1.2](https://www.amazon.de/gp/product/B00XQ4HGH2)|5V|10|-|switch|headers fitted, **SPI only on ICSP header**|
+|[elecfreaks.com](http://www.elecfreaks.com/store/canbus-shield-p-746.html)|5V|10|-|switch|headers to be soldered, **SPI only on ICSP header**|
  >Recommended is a shield with a ESD diode or with a modern transceiver!
 
  >Newer microcontroller boards often have 3.3V GPIO voltage. Please then use the CANdiy shield and configure it to 3.3V (cut a bridge and solder a jumper).
