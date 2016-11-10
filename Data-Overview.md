@@ -28,9 +28,6 @@ ED BMSdiag will present the collected data in sections for better readability. H
     Cell voltages as mean, minimum and maximum value. `dV` is the delta between min and max.
 
     `OCVtimer: 1142 s`  
-    Time to achive **O**pen **C**ell **V**oltage state of the battery.**
-    The value is depending on the mean cell temperature and is continuously calculated - **it will not count down**. The BMS will use this value to calculate the predicted OCV state of the cells to get a baseline for balancing or capacity measurement.
-    [[pictures/OCVrelaxation.png]]
     
   * **Capacity Measurement of the BMS**
 
