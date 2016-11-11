@@ -28,7 +28,7 @@ ED BMSdiag will present the collected data in sections for better readability. H
     Cell voltages as mean, minimum and maximum value. `dV` is the delta between min and max.
 
     `OCVtimer: 1142 s`  
-    Time to achive **O**pen **C**ell **V**oltage state of the battery.
+    Time to achive **O**pen **C**ell **V**oltage state of the battery.  
     The value is depending on the mean cell temperature and is continuously calculated - **it will not count down**. The BMS will use this value to calculate the predicted OCV state of the cells to get a baseline for balancing or capacity measurement.
     [[pictures/OCVrelaxation.png]]
 
@@ -68,7 +68,7 @@ ED BMSdiag will present the collected data in sections for better readability. H
 
   * **Individual Cell Statistics**
 
-    Here you will find the real measurements of the BMS (done during a charge). A good battery will have only one cell with a slightly lower voltage than the maximum value (about <nobr>`dV = 25 mV`</nobr> ). Please also monitor the standard deviation `s`. It will give you an idea about the scattering of the voltages around the mean value. Standard deviation of <nobr>`s < 5 mV`</nobr> are good.
+    Here you will find the real measurements of the BMS (done during a charge). A good battery will have only one cell with a slightly lower voltage than the maximum value (about <nobr>`dV = 25 mV`</nobr> ). Please also monitor the standard deviation `s`. It will give you an idea about the scattering of the voltages around the mean value. A standard deviation of <nobr>`s < 5 mV`</nobr> are good.
 
     `CV mean : 3763 mV, dV = 28 mV, s = 4.09 mV`  
     `CV min  : 3748 mV, # 91`  
