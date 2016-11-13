@@ -7,7 +7,7 @@ If the init fails ("Error Initializing MCP2515...") check if the used Chip Selec
 ```#define CS 10``` or pin 9 on some boards.
 
 ## Wiring correct?
-When the CAN controller is working and you do not get CAN messages with the CAN_receive.ino, you have to check the wiring of the ODB2 to CAN shield connections.  
+When the CAN controller is working and you do not get CAN messages with the ```CAN_receive.ino```, you have to check the wiring of the ODB2 to CAN shield connections.  
 Find testpoints on the shield so you can measure the connection with a continuity test of a multifunction meter. It is a good idea to fit extra headers on the testpoints and check the pinout against the schematic:
 
 **Sparkfun CAN shield:**  
