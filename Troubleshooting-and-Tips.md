@@ -4,7 +4,11 @@ Some tips and tricks to get you up and running...
 Check whether the CAN controller (MCP 2515) is really initialized by the software. Load the ```CAN_receive.ino``` file (from Arduino > libraries > MCP_CAN_lib_15 > examples) and run it.  
 When you get the Message "MCP2515 Initialized Successfully!" the controller was found.
 If the init fails ("Error Initializing MCP2515...") check if the used Chip Select (CS) of the board is corresponding with the code
-```#define CS 10``` or pin 9 on some boards.
+```#define CS 10``` or pin 9 on some boards.  
+If the init still fails, please check if your CAN shield uses the ICSP header for the SPI bus and if this is fittet on the board:
+<p align="left">
+<img  src="pictures/ICSP_header.jpg" width="320"/>
+<p/>
 
 ## Wiring correct?
 When the CAN controller is working and you do not get CAN messages with the ```CAN_receive.ino```, you have to check the wiring of the ODB2 to CAN shield connections.  
@@ -27,3 +31,10 @@ In most diagnostics gateway units pin 4 and 5 (chassis GND and signal GND) are a
 <p align="left">
 <img  src="pictures/OBD2-connector_male.jpg" width="480"/>
 <p/>
+
+## Check CAN levels if necessary
+The CAN bus has dedicated voltage levels for a logical high (idle) and a logical low.
+<p align="left">
+<img  src="pictures/CAN levels.png" width="480"/>
+<p/>
+With an active bus you see 3.5V (or slightly lower when the voltage meter is slow) on the CAN-H line and about 1.5V (or sightly more) on the CAN-L line.
