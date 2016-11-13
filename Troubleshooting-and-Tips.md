@@ -23,7 +23,7 @@ See pinout and schematic. You only need to fit one RJ45 connector - so use heade
 <img  src="pictures/CANdiy_Connectors2.jpg" width="240"/>
 <p/>
 **OBD2 connector:**  
-In most diagnostics gateway pin 4 and 5 (chassis GND and signal GND) are already connected. Also some shield (like Seeedstudio CAN shield) have the connection set up. So in most cases make connections to OBS2 pins 4, 6, 14 and if you need external power pin 16.
+In most diagnostics gateway units pin 4 and 5 (chassis GND and signal GND) are already connected. Also some shields (like Seeedstudio CAN shield) have the connection set up. So in most cases make connections to OBS2 pins 4, 6, 14 and if you need external power pin 16.
 <p align="left">
 <img  src="pictures/OBD2-connector_male.jpg" width="480"/>
 <p/>
