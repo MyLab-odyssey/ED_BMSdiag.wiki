@@ -1,7 +1,7 @@
 Some tips and tricks to get you up and running...
 
 ## CAN controller initialized?
-Check wether the CAN controller (MCP 2515) is really initialized by the software. Load the ```CAN_receive.ino``` file (from Arduino > libraries > MCP_CAN_lib_15 > examples) and run it.  
+Check whether the CAN controller (MCP 2515) is really initialized by the software. Load the ```CAN_receive.ino``` file (from Arduino > libraries > MCP_CAN_lib_15 > examples) and run it.  
 When you get the Message "MCP2515 Initialized Successfully!" the controller was found.
 If the init fails ("Error Initializing MCP2515...") check if the used Chip Select (CS) of the board is corresponding with the code
 ```#define CS 10``` or pin 9 on some boards.
