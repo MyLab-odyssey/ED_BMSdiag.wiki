@@ -8,7 +8,7 @@
 **The Collected Data**
 - **[[Data Overview]]**
 
-- **[Analysis](Data Analysis)**
+- **[[Data Analysis]]**
 
 **[[The Battery]]**
 
