@@ -55,6 +55,7 @@ ED BMSdiag will present the collected data in sections for better readability. H
 
     In addition the isolation on the DC circuit will be measured:  
     `DC isolation  : 5730 kOhm, NO FAULT`. A fault will be reported by values under <nobr>1000 *kOhm*</nobr>.
+    >**A vehicle with 22kW fast charger will report isolation values of about <nobr>6000 *kOhm*</nobr>. See technical specification of BRUSA NLG6!** When the standard OLB is present you will get about <nobr>50000 *kOhm*</nobr> = <nobr>50 *MOhm*</nobr> isolation under normal conditions.
 
   * **Battery Temperatures**
 
