@@ -13,6 +13,7 @@ The hardware will communicate via a serial USB connection, so you need the Ardui
 4. The Smart will indicate an active CAN-Bus with a lit 'P':
 <p align="center">
 <img  src="pictures/LEDparking.jpg" width="240"/><p/>
+
 >This can also be achieved by unlocking the car with the remote-key. In this case the high voltage contactors are not initiated. Recent capacity measurements are only updated with the car active (contactors closed).  
 
 5. When you get a **CONNECTED** message, you will see a splash screen with live data from the CAN bus. Use the CLI for further readouts, please take a look for the [[possible commands|Command-Line-Interface]]. **Enjoy...**
