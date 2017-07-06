@@ -85,6 +85,36 @@ ED BMSdiag will present the collected data in sections for better readability. H
 
     >So <nobr>**51.6 Ah**</nobr> is the minimal capacity of the pack , measured on cell #62.
 
+  * ** Voltage Distribution as Box Plot**
+
+    The voltage distribution of the battery pack is not evenly distributed. The standard deviation will not represent a good indicator when outliners are present. A box plot is much more effective to visualize the data.
+
+    Between the *minimum* and the *maximum* cell voltage the quartiles *Q1* (*p25*), the *median* (*p50*) and the *Q3* (*p75*) values are calculated and displayed:
+
+    >**Example of a very well balanced battery:**
+```
+Voltage Distribution (dV= 27 mV):
+*------------------------------------[]-*
+4141        [4166; 4166; 4167]       4168
+min         [p25; median; p75]        max ```  
+
+    >**Example of a badly balanced battery:**
+    ```
+    Voltage Distribution (dV= 101 mV):
+*-----------------[========|======]-----*
+3978        [4024; 4048; 4064]       4079
+min         [p25; median; p75]        max
+----------------------------------------- ```  
+
+    Between the *Q1* `[` and *Q3* `]` quartiles are 50% of the voltage values. In this interval the *median* `|` will be displayed. The upper and lower *whiskers* `-` represent the lower and upper 25% of the data including outliners, that are not visualized.
+
+    >For further information about box plots see:
+    * [Wikipedia](https://en.wikipedia.org/wiki/Box_plot)
+    * [Box Plot: Display of Distribution:](http://www.physics.csbsju.edu/stats/box2.html)
+    <p align="left">
+    <img  src="http://www.physics.csbsju.edu/stats/simple.box.defs.gif" height="240"/>
+    <p/>
+
 ### **NLG6 Fast Charger**
 
   * **Voltage and Current Readings**
