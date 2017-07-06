@@ -106,7 +106,7 @@ ED BMSdiag will present the collected data in sections for better readability. H
         3978        [4024; 4048; 4064]       4079
         min         [p25; median; p75]        max
 
-    Between the *Q1* `[` and *Q3* `]` quartiles are 50% of the voltage values. In this interval the *median* `|` will be displayed. The upper and lower *whiskers* `-` represent the lower and upper 25% of the data including outliners, that are not visualized.
+    Within the *Q1* `[` and *Q3* `]` quartiles are 50% of the voltage values. In this interval the *median* `|` will be displayed. The upper and lower *whiskers* `-` represent the lower and upper 25% of the data including outliners, that are not visualized.
 
     For further information about box plots see:
     * [Wikipedia](https://en.wikipedia.org/wiki/Box_plot)
