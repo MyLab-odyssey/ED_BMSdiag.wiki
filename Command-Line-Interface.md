@@ -10,50 +10,64 @@ It is also possible to enter a complete command including additional parameters,
 >**In every submenu you can enter a complete command like:
 `bms t` to switch to the other submenu and get the requested readout.**
 
+>**Starting with v0.7.0, the input is no more case sensitive!**
+
 ### **Commands**
 
-|Command | Description
-|--------|------------
-|help, ? | get a list of the available commands.  
-|        |**If you are tight on memory, set the HELP constant to zero (in ED_BMSdiag.h),**
-|bms     | enter the bms submenu
-|nlg6    | enter the fast charger (NLG6) submenu
-|cs      | enter the submenu for cooling and subsystems
-|log     | start / stop logging of data
-|info    | show available memory and status of data logging
-|#       | show real time data (like splash screen)
-|..      | goto main menu
+|Command | Description|
+|--------|------------|
+|help, ? | get a list of the available commands.  |
+|        |**If you are tight on memory, set the HELP constant to zero (in ED_BMSdiag.h),**|
+|bms     | enter the bms submenu|
+|nlg6    | enter the fast charger (NLG6) submenu|
+|cs      | enter the submenu for cooling and subsystems|
+|log     | start / stop logging of data|
+|info    | show available memory and status of data logging|
+|#       | show real time data (like splash screen)|
+|..      | goto main menu|
 
 ### **BMS submenu** (Prompt `BMS >>` )
 
-|Command | Description
-|--------|------------
-|all     | get all available datasets
-|v       | get voltage values
-|t       | get temperatures
+|Command | Description|
+|--------|------------|
+|all     | get all available datasets|
+|v       | get voltage values|
+|t       | get temperatures|
 
 ###  **NLG6 submenu** (Prompt `NLG6 >>` )
 
 > **The menu is only activated, when the NLG6 charger is installed in the car!
 On startup the system will show `NLG6 detected` if the fast charger is present.**
 
-|Command | Description
-|--------|------------
-|all     | get all available datasets
-|t       | get temperatures
+|Command | Description|
+|--------|------------|
+|all     | get all available datasets|
+|v       | get voltage values|
+|t       | get temperatures|
+
+###  **OBL submenu** (Prompt `OBL >>` )
+
+> **This menu is active, when no NLG6 charger is detected and the car is equipped with the standard On Board Loader.**
+> If you know, that the standard charger is installed in the car, you can speed up diag startup by setting the `NLG6TEST 1` definition in the `ED_BMDdiag.h` to zero: `#define NLG6TEST 0`
+
+|Command | Description|
+|--------|------------|
+|all     | get all available datasets|
+|v       | get voltage values|
+|t       | get temperatures|
 
 ### **CS submenu** (Prompt `CS >>` )
 
-|Command | Description
-|--------|------------
-|all     | get all available datasets
+|Command | Description|
+|--------|------------|
+|all     | get all available datasets|
 
 ### **Logging data**
 
-|Command | Description
-|--------|------------
-|on      | start logging
-|on [t]  | set logging interval in seconds and start
-|off     | stop logging
-|off [t] | set logging interval in seconds without starting
-|log     | show info of log status
+|Command | Description|
+|--------|------------|
+|on      | start logging|
+|on [t]  | set logging interval in seconds and start|
+|off     | stop logging|
+|off [t] | set logging interval in seconds without starting|
+|log     | show info of log status|
