@@ -38,7 +38,7 @@ ED BMSdiag will present the collected data in sections for better readability. H
     `Measurement estimation: 0.818`  
     `Actual estimation     : 0.810`  
     The BMS does monitor the capacity of all individual cells during charge. It will show the number of days since the last successful measurement.  
-    `0 day(s)` indicate refreshed values. This counters is reset by the BMS itself and can not manually be altered.  
+    `0 day(s)` indicate refreshed values. This counter is reset by the BMS itself and can not manually be altered.  
     The quality of the measurement will be estimated. Values >0.8 indicate a reliable result. The quality will be improved by a large ∆SOC - so beginning a charge from 20% to a full 100% will get an estimate of about 0.85 .
 
     `CAP mean: 18472 As/10, 51.3 Ah`  
@@ -94,8 +94,8 @@ ED BMSdiag will present the collected data in sections for better readability. H
     **Example of a very well balanced battery:**
 
         Voltage Distribution (dV= 27 mV):
-        *------------------------------------[]-*
-        4141        [4166; 4166; 4167]       4168
+        *---------------------------------->-[]-*
+        4141   02 > [4166; 4166; 4167] < 00  4168
         min         [p25; median; p75]        max
 
 
@@ -103,17 +103,31 @@ ED BMSdiag will present the collected data in sections for better readability. H
 
         Voltage Distribution (dV= 101 mV):
         *-----------------[========|======]-----*
-        3978        [4024; 4048; 4064]       4079
+        3978   00 > [4024; 4048; 4064] < 00  4079
         min         [p25; median; p75]        max
 
-    Within the *Q1* `[` and *Q3* `]` quartiles are 50% of the voltage values. In this interval the *median* `|` will be displayed. The upper and lower *whiskers* `-` represent the lower and upper 25% of the data including outliners, that are not visualized.
+  Within the *Q1* `[` and *Q3* `]` quartiles are 50% of the voltage values. In this interval the *median* `|` will be displayed. The upper and lower *whiskers* `-` represent the lower and upper 25% of the data including outliners, that are only counted, but not visualized in the graph.
 
-    For further information about box plots see:
-    * [Wikipedia](https://en.wikipedia.org/wiki/Box_plot)
-    * [Box Plot: Display of Distribution:](http://www.physics.csbsju.edu/stats/box2.html)
-    <p align="left">
-    <img  src="http://www.physics.csbsju.edu/stats/simple.box.defs.gif" height="240"/>
-    <p/>
+  Outliners are defined to be outside the 3 times *IQR* interval (*IQR* = *Q3* - *Q1*). Suspected outliners are outside the 1.5 times *IQR* interval. This range is used to calculate the number of outliers under and above in the *whiskers*, including the *minimum* and *maximum* vales.
+
+    ** Example for outliners evaluation **
+
+        Voltage Distribution (dV= 31 mV):
+        *-------------------->-------[==|=]-----*
+        3500   08 > [3523; 3525; 3527] < 00  3531
+        min         [p25; median; p75]        max
+
+  The lower `>` and upper `<` interval is visualized when it´s in the range of the graph. Only the *count* of voltage values (here `08` in the lower and `none` in the upper) is displayed, due to the low resolution of the ASCII-scale (40 points).
+  **So in the example eight voltages are off-value in the lower *whisker* and are suspectable *outliners* that are not very well in the range of the mean values.**
+
+  For further information about box plots see:
+  * [Wikipedia](https://en.wikipedia.org/wiki/Box_plot)
+  * [Box Plot: Display of Distribution:](http://www.physics.csbsju.edu/stats/box2.html)
+  <p align="left">
+  <img  src="http://www.physics.csbsju.edu/stats/simple.box.defs.gif" height="240"/>
+  <img  src="http://www.physics.csbsju.edu/stats/complex.box.defs.gif" height="240"/>
+  <p/>
+
 
 ### **NLG6 Fast Charger**
 
@@ -146,6 +160,35 @@ ED BMSdiag will present the collected data in sections for better readability. H
 
     `Internal values:` `23, 23, 23, 23, 23, 23, 23, 23`  
     Get all readings from the internal measurements.
+
+
+### **OBL Standard Charger**
+>**The charger will only report plausible values if actively charging the battery!**
+
+  * **Voltage and Current Readings**
+
+    `User selected : 16 A`  
+    `Cable maximum : 20 A`   
+    List of possible currents (the selected current in the multifunction display, the maximum current the cable is capable of.)
+
+    `AC L1: 226.1 V, 15.8 A`    
+    Single phase data of the mains connection.  
+
+    `DC HV: 351.5 V, 9.3 A`   
+    Voltage and current reported in DC circuit (battery and DC/DC).
+
+    `DC LV: 14.0 V`  
+    On board voltage of 12V-system (measured by charger).
+
+  * **Temperatures**
+
+    `Temperatures Charger-Unit /degC:`  
+    `Reported       : 42`  
+    `Cooling plate  : 38`  
+    `Inlet socket   : 33`  
+    The charger will report a mean temperature of the unit. In addition the liquid cooling loop and the inlet socket will also be monitored.  
+    **With Type1 socket (US) no valid socket temperature is reported**.
+
 
 ### **Cooling- and Subsystems**
 
