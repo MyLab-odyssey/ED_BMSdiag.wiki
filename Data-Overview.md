@@ -106,27 +106,27 @@ ED BMSdiag will present the collected data in sections for better readability. H
         3978   00 > [4024; 4048; 4064] < 00  4079
         min         [p25; median; p75]        max
 
-  Within the *Q1* `[` and *Q3* `]` quartiles are 50% of the voltage values. In this interval the *median* `|` will be displayed. The upper and lower *whiskers* `-` represent the lower and upper 25% of the data including outliners, that are only counted, but not visualized in the graph.
+    Within the *Q1* `[` and *Q3* `]` quartiles are 50% of the voltage values. In this interval the *median* `|` will be displayed. The upper and lower *whiskers* `-` represent the lower and upper 25% of the data including outliners, that are only counted, but not visualized in the graph.
 
-  Outliners are defined to be outside the 3 times *IQR* interval (*IQR* = *Q3* - *Q1*). Suspected outliners are outside the 1.5 times *IQR* interval. This range is used to calculate the number of outliers under and above in the *whiskers*, including the *minimum* and *maximum* vales.
+    Outliners are defined to be outside the 3 times *IQR* interval (*IQR* = *Q3* - *Q1*). Suspected outliners are outside the 1.5 times *IQR* interval. This range is used to calculate the number of outliers under and above in the *whiskers*, including the *minimum* and *maximum* vales.
 
-    ** Example for outliners evaluation **
+    **Example for outliners evaluation**
 
         Voltage Distribution (dV= 31 mV):
         *-------------------->-------[==|=]-----*
         3500   08 > [3523; 3525; 3527] < 00  3531
         min         [p25; median; p75]        max
 
-  The lower `>` and upper `<` interval is visualized when it´s in the range of the graph. Only the *count* of voltage values (here `08` in the lower and `none` in the upper) is displayed, due to the low resolution of the ASCII-scale (40 points).
-  **So in the example eight voltages are off-value in the lower *whisker* and are suspectable *outliners* that are not very well in the range of the mean values.**
+    The lower `>` and upper `<` interval is visualized when it´s in the range of the graph. Only the *count* of voltage values (here `08` in the lower and `none` in the upper) is displayed, due to the low resolution of the ASCII-scale (40 points).
+    **So in the example eight voltages are off-value in the lower *whisker* and are suspectable *outliners* that are not very well in the range of the IRQ window values.**
 
-  For further information about box plots see:
-  * [Wikipedia](https://en.wikipedia.org/wiki/Box_plot)
-  * [Box Plot: Display of Distribution:](http://www.physics.csbsju.edu/stats/box2.html)
-  <p align="left">
-  <img  src="http://www.physics.csbsju.edu/stats/simple.box.defs.gif" height="240"/>
-  <img  src="http://www.physics.csbsju.edu/stats/complex.box.defs.gif" height="240"/>
-  <p/>
+    For further information about box plots see:
+    * [Wikipedia](https://en.wikipedia.org/wiki/Box_plot)
+    * [Box Plot: Display of Distribution:](http://www.physics.csbsju.edu/stats/box2.html)
+    <p align="left">
+    <img  src="http://www.physics.csbsju.edu/stats/simple.box.defs.gif" height="240"/>
+    <img  src="http://www.physics.csbsju.edu/stats/complex.box.defs.gif" height="240"/>
+    <p/>
 
 
 ### **NLG6 Fast Charger**
