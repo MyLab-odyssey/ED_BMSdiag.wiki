@@ -69,7 +69,7 @@ ED BMSdiag will present the collected data in sections for better readability. H
 
   * **Individual Cell Statistics**
 
-    Here you will find the real measurements of the BMS (done during a charge). A good battery will have only one cell with a slightly lower voltage than the maximum value (about <nobr>`dV = 25 mV`</nobr> ). Please also monitor the standard deviation `s`. It will give you an idea about the scattering of the voltages around the mean value. A standard deviation of <nobr>`s < 5 mV`</nobr> are good.
+    Here you will find the real measurements of the BMS (done during a charge). A good battery will have only one cell with a slightly lower voltage than the maximum value (about <nobr>`dV = 25 mV`</nobr> ). Please also monitor the standard deviation `s`. It will give you an idea about the scattering of the voltages around the mean value. A standard deviation of <nobr>`s < 5 mV`</nobr> or lower is good.
 
     `CV mean : 3763 mV, dV = 28 mV, s = 4.09 mV`  
     `CV min  : 3748 mV, # 91`  
