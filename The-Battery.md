@@ -16,6 +16,7 @@ Here you find an overview of the battery system and the technical data:
 
 ## Insights of the Battery
 Thanks to *Sonny Dahunsi*, I can show some of the insights of a Smart ED3 battery module he opened from a salvage car. His findings will be documented here.
+[![license](https://img.shields.io/badge/license-CC_BY_NC_ND_3.0-blue.svg)](pictures/license.txt)
 
 Cover removed and some first measurements:
 <p align="left">
