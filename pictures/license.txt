@@ -1,0 +1,8 @@
+# License
+Smart_ED3 pictures
+(c) 2015 by MyLab-odyssey &
+(c) 2017 by Sonny Dahunsi
+
+
+License: CC-BY-NC-ND 3.0  
+Lizenz: [CC-BY-NC-ND 3.0 de](https://creativecommons.org/licenses/by-nc-nd/3.0/de/)
