@@ -7,12 +7,25 @@ On top of the module are two cooling plates for heat dissipation by the coolant.
 Each module has it's own supervisory electronics for voltage measurement and balancing control of the cells.
 It will also monitor the temperature with three sensors (Theta 1..3)
 
+## Overview of the Battery
 Here you find an overview of the battery system and the technical data:
 
 <p align="left">
 <img  src="pictures/E_18_ACCUmotive.jpg" width="640"/>
 <p/>
 
+## Insights of the Battery
+<p align="left">
+<img  src="pictures/ED3_Battery_Module.jpg" width="640"/>
+<p/>
+<p align="left">
+<img  src="pictures/ED3_CellBalancingBoard_CSC.jpg" width="640"/>
+<p/>
+
+
+**pictures of the battery:** (c) 2017 by my brave friend *Sonny Dahunsi*
+
+## Technical Data and other Sources
 manufacturer                | Deutsche ACCUmotive GmbH & Co. KG
 :---------------------------|:----------------------------------
 type                        | E18-1 EV Batterie
