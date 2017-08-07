@@ -15,9 +15,13 @@ Here you find an overview of the battery system and the technical data:
 <p/>
 
 ## Insights of the Battery
+Thanks to *Sonny Dahunsi*, I can show some of the insights of a Smart ED3 battery module he opened from a salvage car. His findings will be documented here.
+
+Cover removed and some first measurements:
 <p align="left">
 <img  src="pictures/ED3_Battery_Module.jpg" width="640"/>
 <p/>
+The balancing board - getting closer to the dead cell(s):
 <p align="left">
 <img  src="pictures/ED3_CellBalancingBoard_CSC.jpg" width="640"/>
 <p/>
