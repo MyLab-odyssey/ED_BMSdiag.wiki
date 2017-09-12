@@ -1,4 +1,4 @@
-Starting with version **v0.5.0** ED BMSdiag will feature a Command Line Interface (CLI) to navigate through different diagnostic readouts. You can now get data about the fast charger (NLG6) or the cooling system beside the BMS data.
+Starting with version **v0.5.0** ED BMSdiag will feature a Command Line Interface (CLI) to navigate through different diagnostic readouts. You can now get data about the charging system (NLG6 and standard OBL) or the cooling system beside the BMS data.
 See a complete description on the parameters [[here|Data Overview]].
 
 When the CAN-Bus is connected the system will start a standard query and will show them on a welcome splash screen.
@@ -17,9 +17,12 @@ It is also possible to enter a complete command including additional parameters,
 |Command | Description|
 |--------|------------|
 |help, ? | get a list of the available commands.  |
-|        |**If you are tight on memory, set the HELP constant to zero (in ED_BMSdiag.h),**|
+|        |**If you are tight on memory, set the HELP constant to zero (in ED_BMSdiag.h)**|
 |bms     | enter the bms submenu|
-|nlg6    | enter the fast charger (NLG6) submenu|
+|nlg6    | enter the fast charger (NLG6) submenu - if system is present|
+|obl     | use on vehicle with standard charger|
+|all     | run all available tests in sequence|
+|rpt     | get a Battery Status Report (Description [[here|Battery Status Report]])|
 |cs      | enter the submenu for cooling and subsystems|
 |log     | start / stop logging of data|
 |info    | show available memory and status of data logging|
