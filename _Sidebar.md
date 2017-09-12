@@ -5,6 +5,8 @@
 **[[Use ED BMSdiag]]**
 - **[[Command Line Interface]]**
 
+- **[[Battery Status Report]]**
+
 - **[[Data Overview]]**
 
 - **[[Data Analysis]]**
