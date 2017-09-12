@@ -1,0 +1,1 @@
+Get a Battery Status Report to see an overview of the battery condition.
