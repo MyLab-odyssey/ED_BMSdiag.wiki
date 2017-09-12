@@ -1,5 +1,5 @@
 Starting with version **v0.5.0** ED BMSdiag will feature a Command Line Interface (CLI) to navigate through different diagnostic readouts. You can now get data about the fast charger (NLG6) or the cooling system beside the BMS data.
-See a complete description on the parameters [here](Data Overview).
+See a complete description on the parameters [[here|Data Overview]].
 
 When the CAN-Bus is connected the system will start a standard query and will show them on a welcome splash screen.
 When the command prompt is displayed `CMD >>`, use the terminal (IDE serial monitor) to enter commands for further readouts.

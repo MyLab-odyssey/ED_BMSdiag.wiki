@@ -1,6 +1,4 @@
-Get a **Battery Status Report** to see an overview of the battery condition.
-
-From the main menu please use command `rpt` to initiate a report about the battery status:
+Get a **Battery Status Report** to see an overview of the battery condition. From the main menu please use command `rpt` to initiate a report about the battery status:
 
 ```
 ENTER command... (? for help)
@@ -41,12 +39,13 @@ min         [p25; median; p75]        max
 CMD >>
 ```
 You will see the overall status of the battery (`Battery Status   : [OK | FAULT]
-`) and a summary of the BMS measurements. For a detailed description please refer to the [Data Overview section](Data Overview).
+`) and a summary of the BMS measurements. For a detailed description please refer to the [[Data Overview section|Data Overview]].
 
 Some measurements will get a comment to rate the displayed value:
 
-|`Estimation factor`     |rating|remark|
+|measurement     |rating|remark|
 |------------------------|------|------|
+|`Estimation factor`     |||
 |>  0.85                 | excellent ||
 |>  0.82                 | very good ||
 |>  0.80                 | good ||
@@ -60,6 +59,6 @@ Some measurements will get a comment to rate the displayed value:
 |                        | [mm:ss] | ...|
 |                        | [sec] | `OCV timer` will not count down, so the HV OFF timer will be displayed here.|
 
-The **Voltage Distribution** will show, how good the battery is balanced. The cell voltages will be displayed in a **Box Plot** to visualize the balancing level. Here is an example of a badly balanced battery - for more information please refer to the [Data Overview section](Data Overview).
+The **Voltage Distribution** will show, how good the battery is balanced. The cell voltages will be displayed in a **Box Plot** to visualize the balancing level. Here is an example of a badly balanced battery - for more information please refer to the [[Data Overview section|Data Overview]].
 
 [[pictures/Voltage_Distribution_Example.png]]
