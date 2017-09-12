@@ -5,7 +5,6 @@
 **[[Use ED BMSdiag]]**
 - **[[Command Line Interface]]**
 
-**The Collected Data**
 - **[[Data Overview]]**
 
 - **[[Data Analysis]]**
