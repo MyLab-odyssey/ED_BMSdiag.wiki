@@ -45,20 +45,20 @@ Some measurements will get a comment to rate the displayed value:
 
 |measurement     |rating|remark|
 |------------------------|------|------|
-|`Estimation factor`     |||
+|`Estimation factor`     ||**BMS estimate of the measurement quality for the charged capacity.**|
 |>  0.85                 | excellent ||
 |>  0.82                 | very good ||
 |>  0.80                 | good ||
 |>  0.78                 | fair | You need  a larger dSOC, so start test below 20% SOC.|
 |<= 0.78                 | poor | Don't trust the measurement and redo it. Watch out for `OCV state` to be `OK`!|
 |||
-|`OCV state`             |      ||
+|`OCV state`             ||**Open Circuit Voltage** (as steady state of the pack).|
 |`OK`                    |      | `OCV state` achieved|
 |`Ready for cap. meas. !`|      | `OCV state` achieved and `SOC` < 20%, ready for a good capacity measurement.|
 |`wait for `             | [hh:mm] | Time to wait for `OCV state`.|
 |                        | [mm:ss] | ...|
 |                        | [sec] | `OCV timer` will not count down, so the HV OFF timer will be displayed here.|
 
-The **Voltage Distribution** will show, how good the battery is balanced. The cell voltages will be displayed in a **Box Plot** to visualize the balancing level. Here is an example of a badly balanced battery - for more information please refer to the [[Data Overview section|Data Overview]].
+The **Voltage Distribution** will show if the battery is balanced well. The cell voltages of the pack will be displayed in a **Box Plot** to visualize the balancing level. Here is an example of a badly balanced battery - for more information please refer to the [[Data Overview section|Data Overview]]:
 
 [[pictures/Voltage_Distribution_Example.png]]
