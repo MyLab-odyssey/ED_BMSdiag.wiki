@@ -14,10 +14,10 @@ Here you find an overview of the battery system and the technical data:
 <img  src="pictures/E_18_ACCUmotive.jpg" width="640"/>
 <p/>
 
-## Insights of the Battery
+## Insights into the Battery
 [![license](https://img.shields.io/badge/license-CC_BY_NC_ND_3.0-blue.svg)](pictures/license.txt)
 
-Thanks to *Sonny Dahunsi*, I can show some of the insights of a Smart ED3 battery module he opened from a salvage car. His findings will be documented here.
+Thanks to *Sonny Dahunsi*, I can show some of the insights into a Smart ED3 battery module he opened from a salvage car. His findings will be documented here.
 
 
 Cover removed and some first measurements:
