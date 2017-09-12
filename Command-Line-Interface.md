@@ -25,7 +25,7 @@ It is also possible to enter a complete command including additional parameters,
 |rpt     | get a Battery Status Report (Description [[here|Battery Status Report]])|
 |cs      | enter the submenu for cooling and subsystems|
 |log     | start / stop logging of data|
-|info    | show available memory and status of data logging|
+|info    | show if NLG6 was detected and the status of data logging|
 |#       | show real time data (like splash screen)|
 |..      | goto main menu|
 
