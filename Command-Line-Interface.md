@@ -6,9 +6,12 @@ When the command prompt is displayed `CMD >>`, use the terminal (IDE serial moni
 
 >**Please set the terminal to CR (carriage return) for a new line. Otherwise the Command will be ignored!**
 
-It is also possible to enter a complete command including additional parameters, e.g. : `log on 10` to activate logging, with an interval of 10 seconds.  
+It is also possible to enter a complete command including additional parameters, e.g. :
+- `bms all` to enter the `BMS>>` submenu and run the `all` command.
 >**In every submenu you can enter a complete command like:
 `bms t` to switch to the other submenu and get the requested readout.**
+- `log on 10` to activate logging, with an interval of 10 seconds.  
+
 
 >**Starting with v0.7.0, the input is no more case sensitive!**
 
